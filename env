@@ -1,0 +1,3 @@
+OPENAI_API_KEY=sk-ws-H.EMHIPPX.dxw7.MEYCIQCRD_kUVRl3CtkD3ll2mmPYyvacxHhbK1d6tWf2GBZX5AIhAPDoe6MYdE2tjZ0KLKPIawMG--cto8qIqfoszHiGZyZA
+OPENAI_BASE_URL=https://llm-s3xunyg86zev5c7f.cn-beijing.maas.aliyuncs.com/compatible-mode/v1
+LLM_MODEL=deepseek-v4-flash
